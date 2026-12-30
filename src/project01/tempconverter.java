@@ -27,5 +27,3 @@ public class tempconverter {
         scanner.close();
     }
 }
-
-
