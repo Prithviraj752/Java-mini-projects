@@ -1,8 +1,8 @@
-package project01;
+package miniprojects;
 
 import java.util.Scanner;
 
-public class tempconverter {
+public class project01 {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
 
