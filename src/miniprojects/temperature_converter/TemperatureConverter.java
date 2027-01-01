@@ -1,8 +1,8 @@
-package miniprojects;
+package miniprojects.temperature_converter;
 
 import java.util.Scanner;
 
-public class project01 {
+public class TemperatureConverter {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
 

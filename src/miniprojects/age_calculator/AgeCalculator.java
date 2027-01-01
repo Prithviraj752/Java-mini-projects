@@ -1,4 +1,4 @@
-package AgeCalculator;
+package miniprojects.age_calculator;
 
 import java.time.LocalDate;
 import java.time.Period;

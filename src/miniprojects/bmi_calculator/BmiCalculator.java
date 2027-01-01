@@ -1,8 +1,8 @@
-package miniprojects;
+package miniprojects.bmi_calculator;
 
 import java.util.Scanner;
 
-public class project02{
+public class BmiCalculator {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
